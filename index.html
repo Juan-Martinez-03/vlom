@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VLOM - Limpieza Final de Obra | Canning y GBA</title>
+    <!-- Google Fonts & FontAwesome -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Estilos propios -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body id="top">
+    <!-- HEADER CON LOGO Y MENÚ HAMBURGUESA -->
+    <header>
+      <div class="nav-container">
+        <a href="#top" class="logo">
+          <img
+            src="img/vlomimg.jpg"
+            alt="VLOM - Tu casa mi casa"
+            class="logo-img"
+          />
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="#top">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#quienes-somos">Quiénes Somos</a>
+          <a href="#trabajos">Trabajos</a>
+          <a href="#faq">Preguntas</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- HERO CON FONDO CAMBIANTE Y LOGO GRANDE EN EL MEDIO -->
+    <section class="hero" id="inicio">
+      <div class="hero-slides">
+        <!-- 1. Cocina impecable -->
+        <div
+          class="hero-slide active"
+          style="background-image: url(&quot;img/cocina.jpeg&quot;)"
+        ></div>
+        <!-- 2. Baño con bachas relucientes -->
+        <div
+          class="hero-slide"
+          style="background-image: url(&quot;img/bano.jpeg&quot;)"
+        ></div>
+        <!-- 3. Ventanales y aberturas limpias -->
+        <div
+          class="hero-slide"
+          style="background-image: url(&quot;img/ventanas.jpeg&quot;)"
+        ></div>
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <img
+          src="img/vlomimg.jpg"
+          alt="VLOM - Tu casa mi casa"
+          class="hero-logo"
+        />
+        <h1>Convertimos tu casa en hogar</h1>
+        <p>
+          Soluciones integrales de limpieza final de obra premium en Canning,
+          countries y Gran Buenos Aires.
+        </p>
+        <a href="#servicios" class="btn-primary">Ver Nuestros Servicios</a>
+      </div>
+    </section>
+
+    <!-- SERVICIOS (2 OPCIONES: PROFUNDA Y FINAL DE OBRA) -->
+    <section class="section" id="servicios">
+      <h2 class="section-title">Nuestros Servicios</h2>
+      <p class="section-subtitle">
+        Hacé clic en cualquiera de las opciones para ver qué incluye cada
+        trabajo.
+      </p>
+
+      <div class="services-grid">
+        <!-- Tarjeta 1: Limpieza Profunda -->
+        <div class="service-card" data-servicio="profunda">
+          <div class="service-img img-profunda"></div>
+          <div class="service-info">
+            <h3>Limpieza Profunda</h3>
+            <p>
+              Ideal antes de mudarte o para dejar tu casa impecable de punta a
+              punta, llegando a cada rincón, mueble y superficie.
+            </p>
+            <span class="ver-mas"
+              >Ver detalle <i class="fa-solid fa-arrow-right"></i
+            ></span>
+          </div>
+        </div>
+
+        <!-- Tarjeta 2: Limpieza Final de Obra -->
+        <div class="service-card" data-servicio="finalObra">
+          <div class="service-img img-final-obra"></div>
+          <div class="service-info">
+            <h3>Limpieza Final de Obra</h3>
+            <p>
+              Pensada para después de construir o refaccionar, antes de la
+              mudanza: retiramos polvo fino, pintura, cemento y restos de obra.
+            </p>
+            <span class="ver-mas"
+              >Ver detalle <i class="fa-solid fa-arrow-right"></i
+            ></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section class="section about-section" id="quienes-somos">
+      <div class="about-box">
+        <div class="about-text">
+          <span class="about-tag">Sobre VLOM</span>
+          <h2>Quiénes Somos</h2>
+          <p>
+            En <strong>VLOM</strong> nos dedicamos a convertir casas recién
+            construidas o refaccionadas en hogares listos para habitar.
+            Trabajamos en Canning, barrios cerrados y toda la zona sur de Gran
+            Buenos Aires.
+          </p>
+          <p>
+            Contamos con un equipo capacitado, productos profesionales
+            específicos para cada material y un enfoque minucioso en los
+            detalles — desde el riel de una ventana hasta el último rincón de la
+            cocina.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Canning y Countries</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-users"></i>
+              <span>Equipo capacitado</span>
+            </div>
+            <div class="highlight-item">
+              <i class="fa-solid fa-sparkles"></i>
+              <span>Productos profesionales</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-img"></div>
+      </div>
+    </section>
+
+    <!-- GALERÍA DE TRABAJOS REALIZADOS (FOTOS Y VIDEOS SIN AUDIO) -->
+    <section class="section gallery-section" id="trabajos">
+      <h2 class="section-title">Trabajos Realizados</h2>
+      <p class="section-subtitle">
+        Algunos resultados reales en casas y obras de Canning y alrededores.
+        Tocá cualquier foto o video para ampliarlo.
+      </p>
+
+      <div class="gallery-grid">
+        <!-- Video 1: antes y después (sin audio, automático y en bucle) -->
+        <div class="gallery-item gallery-video-item">
+          <video
+            src="img/video_1.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-label="Antes y después - Final de obra"
+          ></video>
+          <div class="gallery-overlay">
+            <span>Antes y Después &middot; Final de Obra</span>
+          </div>
+        </div>
+
+        <!-- Video 2 (sin audio, automático y en bucle) -->
+        <div class="gallery-item gallery-video-item">
+          <video
+            src="img/video_2.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-label="Trabajo realizado - VLOM"
+          ></video>
+          <div class="gallery-overlay">
+            <span>Trabajo Realizado &middot; VLOM</span>
+          </div>
+        </div>
+
+        <!-- Video 2 (sin audio, automático y en bucle) -->
+        <div class="gallery-item gallery-video-item">
+          <video
+            src="img/video_3.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-label="Trabajo realizado - VLOM"
+          ></video>
+          <div class="gallery-overlay">
+            <span>Trabajo Realizado &middot; VLOM</span>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-video-item">
+          <video
+            src="img/video_4.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-label="Trabajo realizado - VLOM"
+          ></video>
+          <div class="gallery-overlay">
+            <span>Trabajo Realizado &middot; VLOM</span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="img/resul_1.jpg" alt="Cocina terminada - Final de obra" />
+          <div class="gallery-overlay">
+            <span>&middot; </span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="img/resul_2.jpg"
+            alt="Baño y griferías - Limpieza profunda"
+          />
+          <div class="gallery-overlay">
+            <span> &middot; </span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img src="img/resul_3.jpg" alt="Ventanales y aberturas limpias" />
+          <div class="gallery-overlay">
+            <span></span>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="img/resul_4.jpg"
+            alt="Estado inicial de obra antes de limpiar"
+          />
+          <div class="gallery-overlay">
+            <span></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery-cta">
+        <a
+          href="https://www.instagram.com/somos.vlom/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-outline"
+        >
+          <i class="fa-brands fa-instagram"></i> Ver más trabajos en @somos.vlom
+        </a>
+      </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES (FAQ) -->
+    <section class="section" id="faq">
+      <h2 class="section-title">Preguntas Frecuentes</h2>
+      <p class="section-subtitle">
+        Resolvemos las dudas más comunes antes de contratar el servicio.
+      </p>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿En qué zonas trabajan?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Trabajamos principalmente en Canning, countries de la zona (Saint
+            Thomas, Terralagos, El Sosiego, El Lauquén, entre otros) y
+            alrededores en GBA Sur.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Qué productos y herramientas llevan?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Llevamos todo nuestro equipamiento: aspiradoras industriales,
+            productos específicos para porcelanatos, removedores de restos de
+            obra, microfibras y herramientas para vidrios y aberturas.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Cuánto dura una limpieza final de obra?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Depende de los metros cuadrados y el estado de la obra. Generalmente
+            una jornada completa es de 8:30 a 17:00 hs con un equipo asignado
+            según el tamaño de la propiedad.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Cómo pido un presupuesto?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Tocá el botón flotante de WhatsApp abajo a la derecha y mandanos la
+            zona, los metros cuadrados aproximados y fotos o videos del estado
+            actual de la casa.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER MODERNO -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Columna 1: Marca -->
+        <div class="footer-brand">
+          <img src="img/vlomimg.jpg" alt="VLOM" class="footer-logo" />
+          <p>
+            Soluciones integrales de limpieza profunda y final de obra en
+            Canning, countries y Gran Buenos Aires Sur.
+          </p>
+          <span class="footer-location">
+            <i class="fa-solid fa-location-dot"></i> Canning, Buenos Aires
+          </span>
+        </div>
+
+        <!-- Columna 2: Navegación -->
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul class="footer-links">
+            <li><a href="#top">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#quienes-somos">Quiénes Somos</a></li>
+            <li><a href="#trabajos">Trabajos</a></li>
+            <li><a href="#faq">Preguntas Frecuentes</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Contacto y Redes -->
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul class="footer-contact">
+            <li>
+              <a
+                href="https://wa.me/5491158424835?text=Hola!%20Vengo%20de%20la%20p%C3%A1gina%20web%20de%20VLOM%20y%20quer%C3%ADa%20consultar%20por%20un%20presupuesto."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-whatsapp"></i> +54 9 11 5842-4835
+              </a>
+            </li>
+            <li>
+              <a
+                href="https://www.instagram.com/somos.vlom/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <i class="fa-brands fa-instagram"></i> @somos.vlom
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Barra inferior -->
+      <div class="footer-bottom">
+        <p>© 2026 <strong>VLOM</strong>. Todos los derechos reservados.</p>
+        <p class="footer-dev">
+          Desarrollado por <strong>Juan Martinez</strong>
+        </p>
+      </div>
+    </footer>
+
+    <!-- MODAL DE SERVICIOS (ESTILO SOBRIO Y EDITORIAL) -->
+    <div class="modal-overlay" id="serviceModal">
+      <div class="modal-box">
+        <button class="modal-close" id="closeModalBtn" aria-label="Cerrar">
+          &times;
+        </button>
+        <div class="modal-header">
+          <span class="modal-tag">Detalle del servicio</span>
+          <h3 id="modalTitle">Título del servicio</h3>
+        </div>
+        <p id="modalDesc" class="modal-desc">Descripción...</p>
+        <ul class="modal-list" id="modalList"></ul>
+        <a
+          href="https://wa.me/5491158424835?text=Hola!%20Vengo%20de%20la%20p%C3%A1gina%20web%20de%20VLOM%20y%20quer%C3%ADa%20consultar%20por%20este%20servicio."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-modal-ws"
+        >
+          <i class="fa-brands fa-whatsapp"></i> Consultar por este servicio
+        </a>
+      </div>
+    </div>
+
+    <!-- LIGHTBOX (VISOR DE FOTOS Y VIDEO EN GRANDE) -->
+    <div class="lightbox-overlay" id="lightboxModal">
+      <button class="lightbox-close" id="closeLightboxBtn" aria-label="Cerrar">
+        &times;
+      </button>
+      <img src="" alt="" id="lightboxImg" />
+      <video
+        src=""
+        id="lightboxVideo"
+        autoplay
+        muted
+        loop
+        playsinline
+        controls
+        style="display: none"
+      ></video>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a
+      href="https://wa.me/5491158424835?text=Hola!%20Vengo%20de%20la%20p%C3%A1gina%20web%20de%20VLOM%20y%20quer%C3%ADa%20consultar%20por%20un%20presupuesto."
+      class="whatsapp-float"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Contactar por WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Script propio -->
+    <script src="script.js"></script>
+  </body>
+</html>
