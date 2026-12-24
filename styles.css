@@ -955,6 +955,12 @@ header {
     opacity: 1;
   }
 
+  /* Oculta los videos 1 y 2 solo en celular (deja visibles el 3 y el 4) */
+  .gallery-video-item:nth-of-type(1),
+  .gallery-video-item:nth-of-type(2) {
+    display: none;
+  }
+
   .faq-question {
     padding: 16px 18px;
     font-size: 0.95rem;
