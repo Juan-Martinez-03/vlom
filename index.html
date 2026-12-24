@@ -170,14 +170,15 @@
       </p>
 
       <div class="gallery-grid">
-        <!-- Video 1: antes y después (sin audio, automático y en bucle) -->
+        <!-- Video 1: antes y después -->
         <div class="gallery-item gallery-video-item">
           <video
-            src="img/video_1.mp4"
+            src="img/video_1.mp4?v=2"
             autoplay
             muted
             loop
             playsinline
+            preload="metadata"
             aria-label="Antes y después - Final de obra"
           ></video>
           <div class="gallery-overlay">
@@ -185,14 +186,15 @@
           </div>
         </div>
 
-        <!-- Video 2 (sin audio, automático y en bucle) -->
+        <!-- Video 2 -->
         <div class="gallery-item gallery-video-item">
           <video
-            src="img/video_2.mp4"
+            src="img/video_2.mp4?v=2"
             autoplay
             muted
             loop
             playsinline
+            preload="metadata"
             aria-label="Trabajo realizado - VLOM"
           ></video>
           <div class="gallery-overlay">
@@ -200,14 +202,15 @@
           </div>
         </div>
 
-        <!-- Video 2 (sin audio, automático y en bucle) -->
+        <!-- Video 3 -->
         <div class="gallery-item gallery-video-item">
           <video
-            src="img/video_3.mp4"
+            src="img/video_3.mp4?v=2"
             autoplay
             muted
             loop
             playsinline
+            preload="metadata"
             aria-label="Trabajo realizado - VLOM"
           ></video>
           <div class="gallery-overlay">
@@ -215,13 +218,15 @@
           </div>
         </div>
 
+        <!-- Video 4 -->
         <div class="gallery-item gallery-video-item">
           <video
-            src="img/video_4.mp4"
+            src="img/video_4.mp4?v=2"
             autoplay
             muted
             loop
             playsinline
+            preload="metadata"
             aria-label="Trabajo realizado - VLOM"
           ></video>
           <div class="gallery-overlay">
@@ -433,6 +438,8 @@
         loop
         playsinline
         controls
+        controlsList="nodownload"
+        preload="metadata"
         style="display: none"
       ></video>
       <p class="lightbox-caption" id="lightboxCaption"></p>
